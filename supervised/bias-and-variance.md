@@ -55,7 +55,7 @@ As the number of training examples increases, the curve eventually flattens sinc
 
 As the number of training examples increases, the difference between the training and cross validation errors decreases. 
 
-![High Variance Learning Curve](image.png)
+![High Variance Learning Curve](../images/high-variance-learning-curve.png)
 
 **In this case, getting more training data is likely to help.** 
 

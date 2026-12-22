@@ -35,6 +35,10 @@
   - [Decision Trees Assignment](assignments/C2W4A1/C2_W4_Decision_Tree_with_Markdown.ipynb)
 
 - Unsupervised Learning
+  - Clustering
+    - [Clustering and K-means Clustering Introduction](unsupervised/clustering/kmeans-clustering-intro.md)
+    - [K-means Clustering](unsupervised/clustering/kmeans-clustering.md)
+    - [Clustering Assignment](assignments/C3W1A1/C3_W1_KMeans_Assignment.ipynb)
 
 ## Tutorials and References
 - [Machine Learning Specialization By Andrew Ng Coursera](https://www.coursera.org/specializations/machine-learning-introduction)
